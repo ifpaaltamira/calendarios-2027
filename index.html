@@ -1124,6 +1124,12 @@ footer{justify-content:center;text-align:center;color:#62736a;font-size:13px;mar
 .night-load td:not(:first-child),.night-load th:not(:first-child){text-align:center;white-space:nowrap}
 .night-load .pending-ch{color:#89643b;background:#fbf4e7;font-weight:650;border-radius:3px;padding:2px 5px;white-space:nowrap}
 .night-day.after-term{background:#f4f5f4;color:#8a938e}
+.night-day.holiday-closed{background:#f9eded}
+.night-day.holiday-closed .night-day-number{color:#8b3948}
+.night-holiday{background:#f0dfe5;color:#854556;border:1px solid #e4c5ce;border-radius:4px;padding:5px;font-size:11px;line-height:1.25}
+.night-holiday strong,.night-holiday small{display:block}
+.night-holiday small{font-weight:600;margin-top:2px}
+
 @media(max-width:650px){.night-load table{font-size:11px}.night-load th,.night-load td{padding:4px}}
 /* Indicador discreto de versão preliminar */
 .preview-badge{margin-left:auto;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;background:#f1dce3;color:#8f3d55;border:1px solid #dba9b8;border-radius:6px;padding:6px 11px;font-size:13px;font-weight:750;letter-spacing:.02em;animation:previewPulse 2.4s ease-in-out infinite}
@@ -2357,64 +2363,351 @@ const {nightClasses,nightOffers}={
       "main_shift": "Noite",
       "regular_room": "Sala 03",
       "events": [
-        {"date": "2027-03-02", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-03-03", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-03-04", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-03-05", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-03-08", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-03-09", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-03-10", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-03-11", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-03-12", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-03-15", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-03-16", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-03-17", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-03-18", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-03-19", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-03-23", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-03-24", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-03-25", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-03-26", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-03-30", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-03-31", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-04-01", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-04-02", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-04-06", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-04-07", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-04-08", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-04-09", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-04-13", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-04-14", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-04-15", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-04-16", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-04-19", "offer": "n10", "hours": 4, "room": "Laboratório III"},
-        {"date": "2027-04-20", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-04-21", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-04-27", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-04-28", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-05-03", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-05-04", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-05-05", "offer": "n45", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-05-10", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-05-11", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-05-12", "offer": "n45", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-05-18", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-05-19", "offer": "n45", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-05-22", "offer": "n45", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-05-25", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-05-26", "offer": "n45", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-06-01", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-06-02", "offer": "n45", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-06-05", "offer": "n45", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-06-08", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-06-09", "offer": "n45", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-06-15", "offer": "n48", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-06-16", "offer": "n45", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-06-22", "offer": "n6", "hours": 4, "room": "Sala 03"},
-        {"date": "2027-06-23", "offer": "n45", "hours": 4, "room": "Sala 03"}
+        {
+          "date": "2027-03-02",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-03-03",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-03-04",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-03-05",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-03-08",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-03-09",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-03-10",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-03-11",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-03-12",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-03-15",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-03-16",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-03-17",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-03-18",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-03-19",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-03-23",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-03-24",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-03-25",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-03-30",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-03-31",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-04-01",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-04-02",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-04-06",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-04-07",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-04-08",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-04-09",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-04-13",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-04-14",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-04-15",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-04-16",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-04-19",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-04-20",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-04-23",
+          "offer": "n10",
+          "hours": 4,
+          "room": "Laboratório III"
+        },
+        {
+          "date": "2027-04-26",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-04-27",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-04-28",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-05-03",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-05-04",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-05-05",
+          "offer": "n45",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-05-10",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-05-11",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-05-12",
+          "offer": "n45",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-05-18",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-05-19",
+          "offer": "n45",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-05-22",
+          "offer": "n45",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-05-25",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-05-26",
+          "offer": "n45",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-06-01",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-06-02",
+          "offer": "n45",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-06-05",
+          "offer": "n45",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-06-08",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-06-09",
+          "offer": "n45",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-06-15",
+          "offer": "n48",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-06-16",
+          "offer": "n45",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-06-22",
+          "offer": "n6",
+          "hours": 4,
+          "room": "Sala 03"
+        },
+        {
+          "date": "2027-06-23",
+          "offer": "n45",
+          "hours": 4,
+          "room": "Sala 03"
+        }
       ],
-      "ead": ["n9", "n15", "n26"],
-      "disciplines": ["n6", "n9", "n10", "n15", "n26", "n45", "n48"],
+      "ead": [
+        "n9",
+        "n15",
+        "n26"
+      ],
+      "disciplines": [
+        "n6",
+        "n9",
+        "n10",
+        "n15",
+        "n26",
+        "n45",
+        "n48"
+      ],
       "start": "2027-03-02",
       "end": "2027-06-25"
     },
@@ -2426,94 +2719,534 @@ const {nightClasses,nightOffers}={
       "main_shift": "Noite",
       "regular_room": "Sala 04",
       "events": [
-        {"date": "2027-02-02", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-03", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-05", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-08", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-09", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-10", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-11", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-12", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-15", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-16", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-17", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-02-18", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-19", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-22", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-23", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-24", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-25", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-02-26", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-01", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-02", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-03", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-04", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-05", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-08", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-09", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-10", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-11", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-12", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-15", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-16", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-17", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-18", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-19", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-22", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-23", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-03-24", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-25", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-26", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-29", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-30", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-03-31", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-01", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-02", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-05", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-06", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-04-07", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-08", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-09", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-12", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-13", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-04-14", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-15", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-19", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-20", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-04-21", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-22", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-26", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-27", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-04-28", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-04-29", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-05-03", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-05-04", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-05-05", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-05-06", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-05-10", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-05-11", "offer": "n41", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-05-12", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-05-14", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-05-18", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-05-19", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-05-21", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-05-25", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-05-26", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-05-28", "offer": "n38", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-06-01", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-06-02", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-06-07", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-06-08", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-06-09", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-06-14", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-06-15", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-06-16", "offer": "n5", "hours": 4, "room": "Sala 04"},
-        {"date": "2027-06-19", "offer": "n13", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-06-21", "offer": "n36", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-06-23", "offer": "n5", "hours": 4, "room": "Sala 04"}
+        {
+          "date": "2027-02-02",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-02-03",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-02-04",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-02-05",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-02-11",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-02-12",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-02-15",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-02-16",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-02-17",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-02-18",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-02-19",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-02-22",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-02-23",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-02-24",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-02-25",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-02-26",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-01",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-02",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-03",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-04",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-05",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-08",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-09",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-10",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-11",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-12",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-15",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-16",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-17",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-18",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-19",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-22",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-23",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-03-24",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-25",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-29",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-30",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-03-31",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-01",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-02",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-05",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-06",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-04-07",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-08",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-09",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-12",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-13",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-04-14",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-15",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-19",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-20",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-04-22",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-26",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-27",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-04-28",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-29",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-05-03",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-05-04",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-05-05",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-05-06",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-05-10",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-05-11",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-05-12",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-05-14",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-05-17",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-05-18",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-05-19",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-05-21",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-05-24",
+          "offer": "n41",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-05-25",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-05-26",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-06-01",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-06-02",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-06-07",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-06-08",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-06-09",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-06-14",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-06-15",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-06-16",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-06-18",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-06-19",
+          "offer": "n13",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-06-21",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-06-22",
+          "offer": "n36",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-06-23",
+          "offer": "n5",
+          "hours": 4,
+          "room": "Sala 04"
+        },
+        {
+          "date": "2027-06-25",
+          "offer": "n38",
+          "hours": 4,
+          "room": "Laboratório I"
+        }
       ],
-      "ead": ["n1", "n14", "n24", "n25"],
-      "disciplines": ["n1", "n5", "n13", "n14", "n24", "n25", "n36", "n38", "n41"],
+      "ead": [
+        "n1",
+        "n14",
+        "n24",
+        "n25"
+      ],
+      "disciplines": [
+        "n1",
+        "n5",
+        "n13",
+        "n14",
+        "n24",
+        "n25",
+        "n36",
+        "n38",
+        "n41"
+      ],
       "start": "2027-02-02",
       "end": "2027-06-25"
     },
@@ -2525,135 +3258,732 @@ const {nightClasses,nightOffers}={
       "main_shift": "Noite",
       "regular_room": "Sala 05",
       "events": [
-        {"date": "2027-02-02", "offer": "n12", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-02-03", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-02-04", "offer": "n12", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-02-05", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-02-06", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-02-08", "offer": "n8", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-02-09", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-02-10", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-02-11", "offer": "n7", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-02-12", "offer": "n12", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-02-13", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-02-15", "offer": "n12", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-02-16", "offer": "n7", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-02-17", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-02-18", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-02-19", "offer": "n12", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-02-20", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-02-22", "offer": "n12", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-02-23", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-02-24", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-02-25", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-02-26", "offer": "n7", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-02-27", "offer": "n11", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-01", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-03-02", "offer": "n12", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-03-03", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-03-04", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-03-05", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-03-06", "offer": "n7", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-03-08", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-03-09", "offer": "n12", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-03-10", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-03-11", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-03-12", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-03-13", "offer": "n7", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-03-15", "offer": "n11", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-03-16", "offer": "n8", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-03-17", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-03-18", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-03-19", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-03-20", "offer": "n11", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-03-22", "offer": "n11", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-03-23", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-03-24", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-03-25", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-03-26", "offer": "n11", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-03-27", "offer": "n7", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-03-29", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-03-30", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-03-31", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-04-01", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-04-02", "offer": "n11", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-03", "offer": "n7", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-05", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-06", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-07", "offer": "n37", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-08", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-04-09", "offer": "n11", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-12", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-13", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-14", "offer": "n37", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-15", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-04-16", "offer": "n37", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-19", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-20", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-21", "offer": "n37", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-22", "offer": "n7", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-23", "offer": "n37", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-26", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-27", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-28", "offer": "n37", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-04-29", "offer": "n8", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-04-30", "offer": "n37", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-01", "offer": "n12", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-05-03", "offer": "n11", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-04", "offer": "n23", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-05-05", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-06", "offer": "n7", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-07", "offer": "n37", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-08", "offer": "n7", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-10", "offer": "n7", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-11", "offer": "n11", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-12", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-13", "offer": "n8", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-05-14", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-05-15", "offer": "n8", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-05-17", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-18", "offer": "n11", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-19", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-20", "offer": "n8", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-05-21", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-05-22", "offer": "n8", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-05-24", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-25", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-26", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-05-27", "offer": "n8", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-05-28", "offer": "n39", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-05-31", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-01", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-02", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-03", "offer": "n8", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-06-04", "offer": "n37", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-05", "offer": "n8", "hours": 4, "room": "Sala 05"},
-        {"date": "2027-06-07", "offer": "n11", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-08", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-09", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-10", "offer": "n7", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-06-11", "offer": "n37", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-12", "offer": "n12", "hours": 4, "room": "Laboratório I"},
-        {"date": "2027-06-14", "offer": "n11", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-15", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-16", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-17", "offer": "n11", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-18", "offer": "n7", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-19", "offer": "n7", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-21", "offer": "n11", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-22", "offer": "n40", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-23", "offer": "n35", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-24", "offer": "n11", "hours": 4, "room": "Laboratório II"},
-        {"date": "2027-06-25", "offer": "n7", "hours": 4, "room": "Laboratório II"}
+        {
+          "date": "2027-02-02",
+          "offer": "n12",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-02-03",
+          "offer": "n39",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-02-04",
+          "offer": "n12",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-02-05",
+          "offer": "n39",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-02-06",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-02-11",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-02-12",
+          "offer": "n12",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-02-13",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-02-15",
+          "offer": "n12",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-02-16",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-02-17",
+          "offer": "n39",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-02-18",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-02-19",
+          "offer": "n12",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-02-20",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-02-22",
+          "offer": "n12",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-02-23",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-02-24",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-02-25",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-02-26",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-02-27",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-01",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-03-02",
+          "offer": "n12",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-03-03",
+          "offer": "n39",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-03-04",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-03-05",
+          "offer": "n39",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-03-06",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-03-08",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-03-09",
+          "offer": "n12",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-03-10",
+          "offer": "n39",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-03-11",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-03-12",
+          "offer": "n39",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-03-13",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-03-15",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-03-16",
+          "offer": "n8",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-03-17",
+          "offer": "n39",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-03-18",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-03-19",
+          "offer": "n39",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-03-20",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-03-22",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-03-23",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-03-24",
+          "offer": "n39",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-03-25",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-03-27",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-03-29",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-03-30",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-03-31",
+          "offer": "n39",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-04-01",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-04-02",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-03",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-05",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-06",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-07",
+          "offer": "n37",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-08",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-04-09",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-10",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-12",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-13",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-14",
+          "offer": "n37",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-15",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-04-16",
+          "offer": "n37",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-17",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-04-19",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-20",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-22",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-23",
+          "offer": "n37",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-24",
+          "offer": "n12",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-04-26",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-27",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-28",
+          "offer": "n37",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-04-29",
+          "offer": "n8",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-04-30",
+          "offer": "n37",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-03",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-04",
+          "offer": "n23",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-05-05",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-06",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-07",
+          "offer": "n37",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-08",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-10",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-11",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-12",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-13",
+          "offer": "n8",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-05-14",
+          "offer": "n39",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-05-15",
+          "offer": "n8",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-05-17",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-18",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-19",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-20",
+          "offer": "n8",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-05-21",
+          "offer": "n39",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-05-22",
+          "offer": "n8",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-05-24",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-25",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-26",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-05-29",
+          "offer": "n8",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-05-31",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-01",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-02",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-03",
+          "offer": "n8",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-06-04",
+          "offer": "n37",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-05",
+          "offer": "n8",
+          "hours": 4,
+          "room": "Sala 05"
+        },
+        {
+          "date": "2027-06-07",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-08",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-09",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-10",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-06-11",
+          "offer": "n37",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-12",
+          "offer": "n12",
+          "hours": 4,
+          "room": "Laboratório I"
+        },
+        {
+          "date": "2027-06-14",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-15",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-16",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-17",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-18",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-19",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-21",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-22",
+          "offer": "n40",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-23",
+          "offer": "n35",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-24",
+          "offer": "n11",
+          "hours": 4,
+          "room": "Laboratório II"
+        },
+        {
+          "date": "2027-06-25",
+          "offer": "n7",
+          "hours": 4,
+          "room": "Laboratório II"
+        }
       ],
       "ead": [],
-      "disciplines": ["n7", "n8", "n11", "n12", "n23", "n35", "n37", "n39", "n40"],
+      "disciplines": [
+        "n7",
+        "n8",
+        "n11",
+        "n12",
+        "n23",
+        "n35",
+        "n37",
+        "n39",
+        "n40"
+      ],
       "start": "2027-02-02",
       "end": "2027-06-25"
     }
   },
   "nightOffers": {
-    "n1": {"id": "n1", "s": "Engenharia de Software I", "code": "TEADS0428", "t": "1", "cls": "tads-3-2026", "hours": 50, "ead": true, "lab": false, "color": "#d7e8f5", "lessonCount": 60},
+    "n1": {
+      "id": "n1",
+      "s": "Engenharia de Software I",
+      "code": "TEADS0428",
+      "t": "1",
+      "cls": "tads-3-2026",
+      "hours": 50,
+      "ead": true,
+      "lab": false,
+      "color": "#d7e8f5",
+      "lessonCount": 60
+    },
     "n5": {
       "id": "n5",
       "s": "Geometria Analítica e Álgebra Linear",
@@ -2668,12 +3998,88 @@ const {nightClasses,nightOffers}={
       "lessonCount": 80,
       "scheduledLessons": 80
     },
-    "n6": {"id": "n6", "s": "Lógica Computacional", "code": "TEADS0415", "t": "4", "cls": "tads-1-2027", "hours": 50, "ead": false, "lab": false, "color": "#d7e8f5", "scheduled": 50.0, "lessonCount": 60, "scheduledLessons": 60},
-    "n7": {"id": "n7", "s": "Inteligência Artificial", "code": "TEADS0176", "t": "5", "cls": "tads-5-2025", "hours": 50, "ead": false, "lab": true, "color": "#d7e8f5", "scheduled": 50.0, "lessonCount": 60, "scheduledLessons": 60},
-    "n8": {"id": "n8", "s": "TCC I", "code": "TEADS0165", "t": "5", "cls": "tads-5-2025", "hours": 33, "ead": false, "lab": false, "color": "#d9ecf0", "scheduled": 33.33, "lessonCount": 40, "scheduledLessons": 40},
-    "n9": {"id": "n9", "s": "Arquitetura de Computadores", "code": "TEADS0416", "t": "5", "cls": "tads-1-2027", "hours": 67, "ead": true, "lab": false, "color": "#d9ecf0", "lessonCount": 80},
-    "n10": {"id": "n10", "s": "Fundamentos da Computação", "code": "TEADS0414", "t": "5", "cls": "tads-1-2027", "hours": 50, "ead": false, "lab": true, "color": "#dbe6f7", "scheduled": 50.0, "lessonCount": 60, "scheduledLessons": 60},
-    "n11": {"id": "n11", "s": "Interface Humano Computador", "code": "TEADS0154", "t": "6", "cls": "tads-5-2025", "hours": 50, "ead": false, "lab": true, "color": "#dbe6f7", "scheduled": 50.0, "lessonCount": 60, "scheduledLessons": 60},
+    "n6": {
+      "id": "n6",
+      "s": "Lógica Computacional",
+      "code": "TEADS0415",
+      "t": "4",
+      "cls": "tads-1-2027",
+      "hours": 50,
+      "ead": false,
+      "lab": false,
+      "color": "#d7e8f5",
+      "scheduled": 50.0,
+      "lessonCount": 60,
+      "scheduledLessons": 60
+    },
+    "n7": {
+      "id": "n7",
+      "s": "Inteligência Artificial",
+      "code": "TEADS0176",
+      "t": "5",
+      "cls": "tads-5-2025",
+      "hours": 50,
+      "ead": false,
+      "lab": true,
+      "color": "#d7e8f5",
+      "scheduled": 50.0,
+      "lessonCount": 60,
+      "scheduledLessons": 60
+    },
+    "n8": {
+      "id": "n8",
+      "s": "TCC I",
+      "code": "TEADS0165",
+      "t": "5",
+      "cls": "tads-5-2025",
+      "hours": 33,
+      "ead": false,
+      "lab": false,
+      "color": "#d9ecf0",
+      "scheduled": 30.0,
+      "lessonCount": 40,
+      "scheduledLessons": 36
+    },
+    "n9": {
+      "id": "n9",
+      "s": "Arquitetura de Computadores",
+      "code": "TEADS0416",
+      "t": "5",
+      "cls": "tads-1-2027",
+      "hours": 67,
+      "ead": true,
+      "lab": false,
+      "color": "#d9ecf0",
+      "lessonCount": 80
+    },
+    "n10": {
+      "id": "n10",
+      "s": "Fundamentos da Computação",
+      "code": "TEADS0414",
+      "t": "5",
+      "cls": "tads-1-2027",
+      "hours": 50,
+      "ead": false,
+      "lab": true,
+      "color": "#dbe6f7",
+      "scheduled": 50.0,
+      "lessonCount": 60,
+      "scheduledLessons": 60
+    },
+    "n11": {
+      "id": "n11",
+      "s": "Interface Humano Computador",
+      "code": "TEADS0154",
+      "t": "6",
+      "cls": "tads-5-2025",
+      "hours": 50,
+      "ead": false,
+      "lab": true,
+      "color": "#dbe6f7",
+      "scheduled": 50.0,
+      "lessonCount": 60,
+      "scheduledLessons": 60
+    },
     "n12": {
       "id": "n12",
       "s": "Sistemas de Educação a Distância",
@@ -2688,9 +4094,44 @@ const {nightClasses,nightOffers}={
       "lessonCount": 40,
       "scheduledLessons": 40
     },
-    "n13": {"id": "n13", "s": "Banco de Dados II", "code": "TEADS0425", "t": "6", "cls": "tads-3-2026", "hours": 50, "ead": false, "lab": true, "color": "#dbe6f7", "scheduled": 50.0, "lessonCount": 60, "scheduledLessons": 60},
-    "n14": {"id": "n14", "s": "Português Instrumental", "code": "TEADS0412", "t": "9", "cls": "tads-3-2026", "hours": 50, "ead": true, "lab": false, "color": "#d7ece7", "lessonCount": 60},
-    "n15": {"id": "n15", "s": "Português Instrumental", "code": "TEADS0412", "t": "9", "cls": "tads-1-2027", "hours": 50, "ead": true, "lab": false, "color": "#d7ece7", "lessonCount": 60},
+    "n13": {
+      "id": "n13",
+      "s": "Banco de Dados II",
+      "code": "TEADS0425",
+      "t": "6",
+      "cls": "tads-3-2026",
+      "hours": 50,
+      "ead": false,
+      "lab": true,
+      "color": "#dbe6f7",
+      "scheduled": 50.0,
+      "lessonCount": 60,
+      "scheduledLessons": 60
+    },
+    "n14": {
+      "id": "n14",
+      "s": "Português Instrumental",
+      "code": "TEADS0412",
+      "t": "9",
+      "cls": "tads-3-2026",
+      "hours": 50,
+      "ead": true,
+      "lab": false,
+      "color": "#d7ece7",
+      "lessonCount": 60
+    },
+    "n15": {
+      "id": "n15",
+      "s": "Português Instrumental",
+      "code": "TEADS0412",
+      "t": "9",
+      "cls": "tads-1-2027",
+      "hours": 50,
+      "ead": true,
+      "lab": false,
+      "color": "#d7ece7",
+      "lessonCount": 60
+    },
     "n23": {
       "id": "n23",
       "s": "Metodologia do Trabalho Científico",
@@ -2705,11 +4146,70 @@ const {nightClasses,nightOffers}={
       "lessonCount": 60,
       "scheduledLessons": 60
     },
-    "n24": {"id": "n24", "s": "Metodologia do Trabalho Científico", "code": "TEADS0432", "t": "16", "cls": "tads-3-2026", "hours": 50, "ead": true, "lab": false, "color": "#dfe5f3", "lessonCount": 60},
-    "n25": {"id": "n25", "s": "Probabilidade e Estatística", "code": "TEADS0422", "t": "141", "cls": "tads-3-2026", "hours": 50, "ead": true, "lab": false, "color": "#dce5ed", "lessonCount": 60},
-    "n26": {"id": "n26", "s": "Fundamentos Matemáticos para Informática", "code": "TEADS0413", "t": "141", "cls": "tads-1-2027", "hours": 50, "ead": true, "lab": false, "color": "#dfe5f3", "lessonCount": 60},
-    "n35": {"id": "n35", "s": "Programação Web II", "code": "TEADS0164", "t": "26", "cls": "tads-5-2025", "hours": 50, "ead": false, "lab": true, "color": "#dce5ed", "scheduled": 50.0, "lessonCount": 60, "scheduledLessons": 60},
-    "n36": {"id": "n36", "s": "Estrutura de Dados", "code": "TEADS0429", "t": "26", "cls": "tads-3-2026", "hours": 67, "ead": false, "lab": true, "color": "#dbe8d7", "scheduled": 66.67, "lessonCount": 80, "scheduledLessons": 80},
+    "n24": {
+      "id": "n24",
+      "s": "Metodologia do Trabalho Científico",
+      "code": "TEADS0432",
+      "t": "16",
+      "cls": "tads-3-2026",
+      "hours": 50,
+      "ead": true,
+      "lab": false,
+      "color": "#dfe5f3",
+      "lessonCount": 60
+    },
+    "n25": {
+      "id": "n25",
+      "s": "Probabilidade e Estatística",
+      "code": "TEADS0422",
+      "t": "141",
+      "cls": "tads-3-2026",
+      "hours": 50,
+      "ead": true,
+      "lab": false,
+      "color": "#dce5ed",
+      "lessonCount": 60
+    },
+    "n26": {
+      "id": "n26",
+      "s": "Fundamentos Matemáticos para Informática",
+      "code": "TEADS0413",
+      "t": "141",
+      "cls": "tads-1-2027",
+      "hours": 50,
+      "ead": true,
+      "lab": false,
+      "color": "#dfe5f3",
+      "lessonCount": 60
+    },
+    "n35": {
+      "id": "n35",
+      "s": "Programação Web II",
+      "code": "TEADS0164",
+      "t": "26",
+      "cls": "tads-5-2025",
+      "hours": 50,
+      "ead": false,
+      "lab": true,
+      "color": "#dce5ed",
+      "scheduled": 50.0,
+      "lessonCount": 60,
+      "scheduledLessons": 60
+    },
+    "n36": {
+      "id": "n36",
+      "s": "Estrutura de Dados",
+      "code": "TEADS0429",
+      "t": "26",
+      "cls": "tads-3-2026",
+      "hours": 67,
+      "ead": false,
+      "lab": true,
+      "color": "#dbe8d7",
+      "scheduled": 66.67,
+      "lessonCount": 80,
+      "scheduledLessons": 80
+    },
     "n37": {
       "id": "n37",
       "s": "Segurança da Informação para o Desenvolvimento de Sistemas",
@@ -2720,12 +4220,38 @@ const {nightClasses,nightOffers}={
       "ead": false,
       "lab": true,
       "color": "#dbe8d7",
-      "scheduled": 33.33,
+      "scheduled": 30.0,
       "lessonCount": 40,
-      "scheduledLessons": 40
+      "scheduledLessons": 36
     },
-    "n38": {"id": "n38", "s": "Redes de Computadores II", "code": "TEADS0426", "t": "27", "cls": "tads-3-2026", "hours": 50, "ead": false, "lab": true, "color": "#f0e8db", "scheduled": 50.0, "lessonCount": 60, "scheduledLessons": 60},
-    "n39": {"id": "n39", "s": "Português Instrumental", "code": "TEADS0136", "t": "9", "cls": "tads-5-2025", "hours": 50, "ead": false, "lab": false, "color": "#f0e8db", "scheduled": 50.0, "lessonCount": 60, "scheduledLessons": 60},
+    "n38": {
+      "id": "n38",
+      "s": "Redes de Computadores II",
+      "code": "TEADS0426",
+      "t": "27",
+      "cls": "tads-3-2026",
+      "hours": 50,
+      "ead": false,
+      "lab": true,
+      "color": "#f0e8db",
+      "scheduled": 50.0,
+      "lessonCount": 60,
+      "scheduledLessons": 60
+    },
+    "n39": {
+      "id": "n39",
+      "s": "Português Instrumental",
+      "code": "TEADS0136",
+      "t": "9",
+      "cls": "tads-5-2025",
+      "hours": 50,
+      "ead": false,
+      "lab": false,
+      "color": "#f0e8db",
+      "scheduled": 43.33,
+      "lessonCount": 60,
+      "scheduledLessons": 52
+    },
     "n40": {
       "id": "n40",
       "s": "Desenvolvimento para Dispositivos Móveis I",
@@ -2768,7 +4294,20 @@ const {nightClasses,nightOffers}={
       "lessonCount": 40,
       "scheduledLessons": 40
     },
-    "n48": {"id": "n48", "s": "Inglês Instrumental", "code": "TEADS0417", "t": "43", "cls": "tads-1-2027", "hours": 50, "ead": false, "lab": false, "color": "#dbe8d7", "scheduled": 50.0, "lessonCount": 60, "scheduledLessons": 60}
+    "n48": {
+      "id": "n48",
+      "s": "Inglês Instrumental",
+      "code": "TEADS0417",
+      "t": "43",
+      "cls": "tads-1-2027",
+      "hours": 50,
+      "ead": false,
+      "lab": false,
+      "color": "#dbe8d7",
+      "scheduled": 50.0,
+      "lessonCount": 60,
+      "scheduledLessons": 60
+    }
   }
 };
 
@@ -2851,6 +4390,112 @@ const labNames = ["Laboratório I", "Laboratório II", "Laboratório III"],
     "Laboratório II": "Terça",
     "Laboratório III": "Quinta"
   };
+const academicHolidays = {
+  "2027-01-01": [
+    "Ano Novo",
+    "Feriado"
+  ],
+  "2027-01-20": [
+    "São Sebastião",
+    "Feriado"
+  ],
+  "2027-02-08": [
+    "Ponto facultativo",
+    "Facultado"
+  ],
+  "2027-02-09": [
+    "Carnaval",
+    "Facultado"
+  ],
+  "2027-02-10": [
+    "Quarta-feira de Cinzas",
+    "Facultado"
+  ],
+  "2027-03-26": [
+    "Sexta-feira da Paixão",
+    "Feriado"
+  ],
+  "2027-03-28": [
+    "Páscoa",
+    "Feriado"
+  ],
+  "2027-04-21": [
+    "Tiradentes",
+    "Feriado"
+  ],
+  "2027-05-01": [
+    "Dia do Trabalho",
+    "Feriado"
+  ],
+  "2027-05-27": [
+    "Corpus Christi",
+    "Feriado / facultado"
+  ],
+  "2027-05-28": [
+    "Ponto facultativo",
+    "Facultado"
+  ],
+  "2027-08-15": [
+    "Adesão do Pará",
+    "Feriado"
+  ],
+  "2027-09-06": [
+    "Ponto facultativo",
+    "Facultado"
+  ],
+  "2027-09-07": [
+    "Independência do Brasil",
+    "Feriado"
+  ],
+  "2027-10-11": [
+    "Ponto facultativo",
+    "Facultado"
+  ],
+  "2027-10-12": [
+    "Nossa Senhora de Aparecida",
+    "Feriado"
+  ],
+  "2027-10-15": [
+    "Dia dos Professores",
+    "Facultado"
+  ],
+  "2027-10-28": [
+    "Dia do Servidor Público",
+    "Facultado"
+  ],
+  "2027-10-29": [
+    "Ponto facultativo",
+    "Facultado"
+  ],
+  "2027-11-01": [
+    "Feriado / facultado (conforme calendário)",
+    "Feriado / facultado"
+  ],
+  "2027-11-02": [
+    "Finados",
+    "Feriado"
+  ],
+  "2027-11-06": [
+    "Aniversário de Altamira",
+    "Feriado"
+  ],
+  "2027-11-15": [
+    "Proclamação da República",
+    "Feriado"
+  ],
+  "2027-11-20": [
+    "Consciência Negra",
+    "Feriado"
+  ],
+  "2027-12-08": [
+    "Imaculada Conceição",
+    "Feriado"
+  ],
+  "2027-12-25": [
+    "Natal",
+    "Feriado"
+  ]
+};
 const monthNames = ["Fevereiro", "Março", "Abril", "Maio", "Junho"];
 const monthSelect = el("nightMonth");
 monthNames.forEach((name, i) => {
@@ -3067,7 +4712,7 @@ function appendMonthBlock(cell, subject, meta, time, color) {
 // Ocupação dos laboratórios e calendários mensais
 function labDayBlocks(cell, date, dateKey, occupied) {
   const wd = (date.getDay() + 6) % 7;
-  if (wd > 4 || dateKey < "2027-02-02") return;
+  if (wd > 4 || dateKey < "2027-02-02" || dateKey > "2027-06-25" || academicHolidays[dateKey]) return;
   const weekday = days[wd];
   if (weekday === labMaintenance[selectedLab]) {
     const m = document.createElement("div");
@@ -3125,9 +4770,17 @@ function showNight(events, title, mode) {
         const dayKey = ymd(date),
           occupied = new Set(),
           afterTerm = dayKey > "2027-06-25";
-        if (afterTerm && mode !== "lab") cell.classList.add("after-term");
-        if (mode === "lab") labDayBlocks(cell, date, dayKey, occupied);
-        const es = events.filter(e => e.date === dayKey);
+        if (afterTerm) cell.classList.add("after-term");
+        const holiday = academicHolidays[dayKey];
+        if (holiday) {
+          cell.classList.add("holiday-closed");
+          const label = document.createElement("div");
+          label.className = "night-holiday";
+          label.innerHTML = "<strong>" + esc(holiday[0]) + "</strong><small>" + esc(holiday[1]) + " · Sem aulas</small>";
+          cell.append(label);
+        }
+        if (!holiday && mode === "lab") labDayBlocks(cell, date, dayKey, occupied);
+        const es = holiday ? [] : events.filter(e => e.date === dayKey);
         for (const e of es) {
           const a = nightOffers[e.offer],
             p = persons[e.t],
@@ -3228,7 +4881,7 @@ function renderAll() {
     if (ns.length) showNight(ns, "Agenda Mensal Noturna", "teacher");
   } else {
     el("panelTitle").textContent = selectedLab;
-    el("summary").textContent = "Manhã, tarde e noite · " + labMaintenance[selectedLab] + " (manutenção diurna)";
+    el("summary").textContent = "Manhã, tarde e noite · " + labMaintenance[selectedLab] + " (manutenção diurna) · Feriados e facultados sem ocupação";
     eadBlockFor(null, null);
     showNight(nightEvents.filter(e => e.room === selectedLab), "Disponibilidade Mensal", "lab");
   }
